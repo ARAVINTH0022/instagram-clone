@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Instagram Clone | Ayush Insta UI</title>
+  <link rel="stylesheet" href="styles.css">
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+</head>
+<body class="dark-theme">
+  <div class="app-container">
+    
+    <!-- LEFT SIDEBAR NAV -->
+    <aside class="sidebar">
+      <div class="sidebar-logo">
+        <h1 class="logo-text">Instagram</h1>
+        <i class="fa-brands fa-instagram logo-icon"></i>
+      </div>
+
+      <nav class="nav-menu">
+        <a href="#" class="nav-item active" data-tab="home">
+          <i class="fa-solid fa-house"></i>
+          <span>Home</span>
+        </a>
+        <a href="#" class="nav-item" id="search-btn">
+          <i class="fa-solid fa-magnifying-glass"></i>
+          <span>Search</span>
+        </a>
+        <a href="#" class="nav-item" data-tab="explore">
+          <i class="fa-regular fa-compass"></i>
+          <span>Explore</span>
+        </a>
+        <a href="#" class="nav-item" data-tab="reels">
+          <i class="fa-solid fa-clapperboard"></i>
+          <span>Reels</span>
+        </a>
+        <a href="#" class="nav-item" data-tab="messages">
+          <i class="fa-regular fa-paper-plane"></i>
+          <span class="badge-container">Messages <span class="badge">3</span></span>
+        </a>
+        <a href="#" class="nav-item" id="notifications-btn">
+          <i class="fa-regular fa-heart"></i>
+          <span>Notifications</span>
+        </a>
+        <a href="#" class="nav-item" id="create-post-btn">
+          <i class="fa-regular fa-square-plus"></i>
+          <span>Create</span>
+        </a>
+        <a href="#" class="nav-item" data-tab="profile">
+          <img src="assets/avatar_user.jpg" alt="Profile" class="nav-avatar">
+          <span>Profile</span>
+        </a>
+      </nav>
+
+      <div class="sidebar-footer">
+        <button id="theme-toggle" class="nav-item theme-btn">
+          <i class="fa-solid fa-moon"></i>
+          <span id="theme-text">Dark Mode</span>
+        </button>
+        <a href="#" class="nav-item">
+          <i class="fa-solid fa-bars"></i>
+          <span>More</span>
+        </a>
+      </div>
+    </aside>
+
+    <!-- MAIN CONTENT AREA -->
+    <main class="main-layout">
+      
+      <!-- HOME VIEW -->
+      <section id="home-view" class="view-section active">
+        <div class="feed-container">
+          
+          <!-- STORIES TRAY -->
+          <div class="stories-wrapper">
+            <div class="story-item create-story">
+              <div class="story-avatar-container">
+                <img src="assets/avatar_user.jpg" alt="Your Story">
+                <div class="add-story-icon"><i class="fa-solid fa-plus"></i></div>
+              </div>
+              <span class="story-username">Your Story</span>
+            </div>
+
+            <div class="story-item" data-username="alex_dev" data-img="assets/post_sunset.jpg">
+              <div class="story-avatar-container active-ring">
+                <img src="assets/avatar_user.jpg" alt="alex_dev">
+              </div>
+              <span class="story-username">alex_dev</span>
+            </div>
+
+            <div class="story-item" data-username="maya_design" data-img="assets/post_workspace.jpg">
+              <div class="story-avatar-container active-ring">
+                <img src="assets/avatar_user.jpg" alt="maya_design">
+              </div>
+              <span class="story-username">maya_design</span>
+            </div>
+
+            <div class="story-item" data-username="sarah_code">
+              <div class="story-avatar-container active-ring">
+                <img src="assets/avatar_user.jpg" alt="sarah_code">
+              </div>
+              <span class="story-username">sarah_code</span>
+            </div>
+
+            <div class="story-item" data-username="aravinth_tech">
+              <div class="story-avatar-container active-ring">
+                <img src="assets/avatar_user.jpg" alt="aravinth_tech">
+              </div>
+              <span class="story-username">aravinth_tech</span>
+            </div>
+          </div>
+
+          <!-- POSTS FEED -->
+          <div id="posts-feed" class="posts-feed">
+            <!-- Posts rendered dynamically via JavaScript -->
+          </div>
+        </div>
+
+        <!-- RIGHT SIDEBAR (SUGGESTIONS & PROFILE) -->
+        <aside class="right-widgets">
+          <div class="user-profile-widget">
+            <img src="assets/avatar_user.jpg" alt="Aravinth" class="widget-avatar">
+            <div class="widget-user-info">
+              <span class="username">aravinth_0022</span>
+              <span class="fullname">Aravinth • Full Stack Dev</span>
+            </div>
+            <button class="switch-btn">Switch</button>
+          </div>
+
+          <div class="suggestions-header">
+            <span>Suggested for you</span>
+            <a href="#">See All</a>
+          </div>
+
+          <div class="suggestions-list">
+            <div class="suggestion-item">
+              <img src="assets/avatar_user.jpg" alt="User">
+              <div class="suggestion-info">
+                <span class="username">rohit_react</span>
+                <span class="subtext">Followed by alex_dev + 4 more</span>
+              </div>
+              <button class="follow-btn">Follow</button>
+            </div>
+
+            <div class="suggestion-item">
+              <img src="assets/avatar_user.jpg" alt="User">
+              <div class="suggestion-info">
+                <span class="username">jessica_uiux</span>
+                <span class="subtext">Suggested for you</span>
+              </div>
+              <button class="follow-btn">Follow</button>
+            </div>
+
+            <div class="suggestion-item">
+              <img src="assets/avatar_user.jpg" alt="User">
+              <div class="suggestion-info">
+                <span class="username">code_master_99</span>
+                <span class="subtext">New to Instagram</span>
+              </div>
+              <button class="follow-btn">Follow</button>
+            </div>
+          </div>
+
+          <footer class="widgets-footer">
+            <p>About • Help • Press • API • Jobs • Privacy • Terms • Locations • Language</p>
+            <p class="copyright">© 2026 INSTAGRAM CLONE BY ARAVINTH</p>
+          </footer>
+        </aside>
+      </section>
+
+      <!-- EXPLORE VIEW -->
+      <section id="explore-view" class="view-section">
+        <h2 class="section-title">Explore Trending Content</h2>
+        <div class="explore-grid" id="explore-grid">
+          <!-- Dynamic Grid items -->
+        </div>
+      </section>
+
+      <!-- PROFILE VIEW -->
+      <section id="profile-view" class="view-section">
+        <div class="profile-header">
+          <div class="profile-avatar-large">
+            <img src="assets/avatar_user.jpg" alt="User Profile">
+          </div>
+          <div class="profile-details">
+            <div class="profile-title-row">
+              <h2 class="profile-username">aravinth_0022</h2>
+              <button class="btn-primary">Edit Profile</button>
+              <button class="btn-secondary">View Archive</button>
+              <i class="fa-solid fa-gear settings-icon"></i>
+            </div>
+
+            <div class="profile-stats">
+              <span><strong>12</strong> posts</span>
+              <span><strong>1,420</strong> followers</span>
+              <span><strong>512</strong> following</span>
+            </div>
+
+            <div class="profile-bio">
+              <span class="bio-name">Aravinth R</span>
+              <p>💻 Full Stack Web Developer | UI/UX Enthusiast</p>
+              <p>🚀 Building cool projects with Modern Tech Stacks</p>
+              <a href="https://github.com/ARAVINTH0022" target="_blank" class="bio-link">github.com/ARAVINTH0022</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="profile-tabs">
+          <button class="tab-btn active"><i class="fa-solid fa-table-cells"></i> POSTS</button>
+          <button class="tab-btn"><i class="fa-regular fa-bookmark"></i> SAVED</button>
+          <button class="tab-btn"><i class="fa-solid fa-user-tag"></i> TAGGED</button>
+        </div>
+
+        <div class="profile-posts-grid" id="profile-grid">
+          <!-- Profile Grid Posts -->
+        </div>
+      </section>
+
+    </main>
+
+    <!-- MOBILE BOTTOM NAVIGATION -->
+    <nav class="mobile-nav">
+      <a href="#" class="mobile-nav-item active" data-tab="home"><i class="fa-solid fa-house"></i></a>
+      <a href="#" class="mobile-nav-item" data-tab="explore"><i class="fa-regular fa-compass"></i></a>
+      <a href="#" class="mobile-nav-item" data-tab="reels"><i class="fa-solid fa-clapperboard"></i></a>
+      <a href="#" class="mobile-nav-item" id="mobile-create-btn"><i class="fa-regular fa-square-plus"></i></a>
+      <a href="#" class="mobile-nav-item" data-tab="profile"><img src="assets/avatar_user.jpg" alt="Profile"></a>
+    </nav>
+
+  </div>
+
+  <!-- CREATE POST MODAL -->
+  <div class="modal" id="create-modal">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h3>Create New Post</h3>
+        <button class="close-modal" id="close-create-modal">&times;</button>
+      </div>
+      <form id="create-post-form">
+        <div class="modal-body">
+          <div class="image-upload-area">
+            <i class="fa-regular fa-image upload-icon"></i>
+            <p>Paste Image URL or Choose Preset</p>
+            <input type="url" id="post-image-url" placeholder="https://example.com/image.jpg" required>
+            <div class="preset-images">
+              <button type="button" class="preset-btn" data-url="assets/post_sunset.jpg">Sunset Preset</button>
+              <button type="button" class="preset-btn" data-url="assets/post_workspace.jpg">Workspace Preset</button>
+            </div>
+          </div>
+          <div class="post-details-area">
+            <textarea id="post-caption" placeholder="Write a caption..." rows="4" required></textarea>
+            <input type="text" id="post-location" placeholder="Add location (e.g. San Francisco, CA)">
+          </div>
+        </div>
+        <div class="modal-footer">
+          <button type="submit" class="btn-primary">Share Post</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- STORY VIEWER MODAL -->
+  <div class="modal story-modal" id="story-modal">
+    <div class="story-viewer">
+      <div class="story-progress-bar"><div class="progress-fill" id="story-progress"></div></div>
+      <div class="story-header">
+        <img src="assets/avatar_user.jpg" alt="Story User" id="story-avatar">
+        <span id="story-username-display">User</span>
+        <button class="close-story" id="close-story-modal">&times;</button>
+      </div>
+      <img src="assets/post_sunset.jpg" alt="Story Content" id="story-image-content">
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
